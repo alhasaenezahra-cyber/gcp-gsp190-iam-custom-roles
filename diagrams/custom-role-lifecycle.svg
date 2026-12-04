@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" role="img" aria-labelledby="title description">
+  <title id="title">Project-level custom viewer role lifecycle</title>
+  <desc id="description">The custom viewer role was configured, disabled, deleted and restored. The final observed stage was DISABLED.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L9 4.5L0 9Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect width="960" height="250" rx="20" fill="#f1f5f9"/>
+  <g font-family="Arial, sans-serif" fill="#172554">
+    <text x="32" y="48" font-size="26" font-weight="700">Custom viewer role lifecycle</text>
+    <text x="32" y="74" font-size="15" fill="#334155">Project-level IAM role · Google Skills GSP190</text>
+    <g fill="#fff" stroke="#94a3b8">
+      <rect x="32" y="103" width="187" height="80" rx="12"/>
+      <rect x="266" y="103" width="187" height="80" rx="12"/>
+      <rect x="500" y="103" width="187" height="80" rx="12"/>
+      <rect x="734" y="103" width="194" height="80" rx="12" fill="#e6efff" stroke="#2563eb"/>
+    </g>
+    <g text-anchor="middle" font-weight="700" font-size="17">
+      <text x="125" y="135">Configured</text><text x="359" y="135">Disabled</text>
+      <text x="593" y="135">Deleted</text><text x="831" y="135">Restored</text>
+    </g>
+    <g text-anchor="middle" fill="#334155" font-size="14">
+      <text x="125" y="160">Custom viewer role</text><text x="359" y="160">Stage: DISABLED</text>
+      <text x="593" y="160">Marked as deleted</text><text x="831" y="160">Stage: DISABLED</text>
+    </g>
+    <g fill="none" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M222 143H262"/><path d="M456 143H496"/><path d="M690 143H730"/>
+    </g>
+    <text x="32" y="220" font-size="15" fill="#334155">Observed outcome · The restored role retained its disabled stage.</text>
+  </g>
+</svg>
